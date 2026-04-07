@@ -1,1 +1,22 @@
+# Python 仮想環境 (uv)
+.venv/
+
+# Python キャッシュ・一時ファイル
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook 一時ファイル
+.ipynb_checkpoints/
+
+# VS Code 設定 (必要に応じて)
+.vscode/
 *.code-workspace
+
+# OS一時ファイル
+.DS_Store
+Thumbs.db
+
+# プロジェクト固有の入出力データ (画像にあるフォルダ)
+# もし input や output の中身を GitHub に上げたくない場合は追加
+# output/
