@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "geopy>=2.4.1",
+    "geopy>=2.5.0",
     "ipykernel>=7.2.0",
     "nominatim>=0.1",
 ]
